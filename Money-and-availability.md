@@ -13,7 +13,7 @@ There is two commands available related to money and items:
 * /pay
 * /avail
 
-More details for these commands can be found here: [Wiki Link](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT/wiki/Chat-Commands)
+More details for these commands can be found here: [Wiki Link](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Chat-Commands)
 
 The /pay command, when executed by a GM, will create a chat card with a "Pay" button for players to click. Tolls have never been easier!
 

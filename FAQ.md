@@ -4,16 +4,16 @@ Welcome on this FAQ made for the WFRP-4e Foundry system.
 Foundry is a Virtual Tabletop software that can support playing roleplaying games online. These games can be played by installing packages known as **systems**. These systems can come with various features, such as character sheets, premade actors or items, and specialized functions to make playing the game easier. This WFRP4e system comes with many such features, and this FAQ only covers questions related to this system and those features. If you have questions related to the core Foundry software, please go to the [Official Foundry FAQ](https://foundryvtt.com/article/faq/)
 
 ## How to install WFRP4e system ?
-You can install the system by clicking the "Install System" button in the main menu of Foundry. Find **Warhammer Fantasy 4th Edition**, and click install. If for some reason this doesn't work, please follow the instructions provided in the [README](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT#installation---auto-installer-recommended)
+You can install the system by clicking the "Install System" button in the main menu of Foundry. Find **Warhammer Fantasy 4th Edition**, and click install. If for some reason this doesn't work, please follow the instructions provided in the [README](https://github.com/moo-man/WFRP4e-FoundryVTT#installation---auto-installer-recommended)
 
 ## How does it work? What does it do?
-You can watch multiple videos that covers most of the functionalities here: [Current State](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT#current-state)  
+You can watch multiple videos that covers most of the functionalities here: [Current State](https://github.com/moo-man/WFRP4e-FoundryVTT#current-state)  
 You can find more information on the advanced features in this Wiki.
 
 ## I have a bug, what do I do?
 First, make sure you are using the latest available version of the system by using the "Check update" button in your Game System setup.  
 ![Annotation 2020-05-14 005112](https://user-images.githubusercontent.com/581736/81873949-17256a00-957d-11ea-9b29-2764e3e1220f.jpg)  
-If you already have the latest available version, please check if your issue is already reported in the "[Issues](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT/issues)" tab.  
+If you already have the latest available version, please check if your issue is already reported in the "[Issues](https://github.com/moo-man/WFRP4e-FoundryVTT/issues)" tab.  
 If not, you can join us on [Discord](https://discordapp.com/invite/DDBZUDf) to find more help or open a new issue here on Github.
 
 ## How does the "Opposed test" system works?

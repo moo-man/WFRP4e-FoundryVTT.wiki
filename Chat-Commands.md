@@ -5,7 +5,7 @@
 
 **Note**: `/table <anything-unrecognized>` will pull up the table help menu.
 
-[Wiki Link](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT/wiki/Tables)
+[Wiki Link](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Tables)
 
 ## Conditions
 **Command**: `/cond <condition-name>`
@@ -14,14 +14,14 @@
 
 **Note**: `/cond` will match the closest spelling condition and display it. `/cond abl` == `/cond ablaze`.
 
-[Wiki Link](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT/wiki/Conditions)
+[Wiki Link](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Conditions)
 
 ## Character Generation
 **Command**: `/char`
 
 **Note**: Begins character generation
 
-[Wiki Link](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT/wiki/Character-Generation)
+[Wiki Link](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Character-Generation)
 
 ## Name Generation
 **Command**: `/name <species> <gender>`
