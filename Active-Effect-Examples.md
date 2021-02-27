@@ -18,3 +18,10 @@ if (sl >= 6)
     args.result.extra.color_green = true
 }
 ```
+
+## Add SL + 1 Ablaze with a Critical
+`Type: Apply Damage`
+```js
+if (args.opposeData.attackerTestResult.extra.critical)
+   args.actor.addCondition("ablaze", Number(args.opposeData.attackerTestResult.SL)+1)
+```
