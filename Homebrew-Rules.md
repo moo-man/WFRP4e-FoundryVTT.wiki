@@ -51,7 +51,7 @@ These innate talents would lead to a very troubled childhood. However, these may
 
 ⚫ **Outnumbering**: At the end of their turn, a creature outnumbered X to 1 loses X advantage.
 
-### Conditions**: 
+### Conditions: 
 
 🟢 **Broken**: You do not gain the Fatigued Condition after losing a Broken Condition.
 
@@ -83,41 +83,41 @@ _Ex. I have 4 Wounds left, 50 Toughness, I take 5 Damage. That would go 1 past 0
 
 ## Advantage
 
-🟢 * Advantage does not apply to Casting, but you do gain Advantage from successfully casting.
+🟢 Advantage does not apply to Casting, but you do gain Advantage from successfully casting.
 
-🟢 * Advantage does</span> add to Channelling.
+🟢 Advantage does</span> add to Channelling.
 
 **The Swirling Winds**:
 
-⚫ * The Winds modifier only applies to Channelling 
+⚫ The Winds modifier only applies to Channelling 
 
 **Opposing Magic**:
 
-⚫ * For all Magic Missiles,and other spells on a case by case basis, you can oppose it with Dodge, or some other skill subject to GM approval. Note that like other attacks, only individual SL is used to determine damage, so failing the Dodge doesn't increase damage.
+⚫ For all Magic Missiles,and other spells on a case by case basis, you can oppose it with Dodge, or some other skill subject to GM approval. Note that like other attacks, only individual SL is used to determine damage, so failing the Dodge doesn't increase damage.
 
 ## Overcasting
 
-🟢 * Overcasting "spends" the SL used, so if the spell does damage, for each Overcast used, the spell does –2 Damage, and is easier to Dodge (see above Opposing Magic).
+🟢 Overcasting "spends" the SL used, so if the spell does damage, for each Overcast used, the spell does –2 Damage, and is easier to Dodge (see above Opposing Magic).
 
 _Ex. Dart casted at 6 SL for 10 Damage, overcasted 2 times, each of the 3 targets must Dodge, winning an opposed test against 2 SL, and upon losing they take6 Damage._
 
 **Miscasts**:
 
-🟢 * Using modified Miscast Tables
+🟢 Using modified Miscast Tables
 
-🟢 * Rolling a 100 increases miscast severity by 1: Major Miscast when Casting or Catastrophic when Channelling.
+🟢 Rolling a 100 increases miscast severity by 1: Major Miscast when Casting or Catastrophic when Channelling.
 
 ### Dispelling
 
-⚫ *   Unless you reserve your previous turn's Action to Dispel, you cannot use an Action on the next turn after you make a Dispel attempt.
+⚫ Unless you reserve your previous turn's Action to Dispel, you cannot use an Action on the next turn after you make a Dispel attempt.
 
-⚫ *   You are subject to Miscasts as if you are Casting.
+⚫ You are subject to Miscasts as if you are Casting.
 
-⚫ *   Dispel rules are changed as follows: Make an Opposed Language (Magick) Test. If you succeed and win, you dispel the spell completely. If you fail your Test, nothing happens. However, if you either Fumble your Test, or succeed and lose the Opposed Test, the spell uses the SL of the Opposed Test to determine whether the casting was successful as normal.
+⚫ Dispel rules are changed as follows: Make an Opposed Language (Magick) Test. If you succeed and win, you dispel the spell completely. If you fail your Test, nothing happens. However, if you either Fumble your Test, or succeed and lose the Opposed Test, the spell uses the SL of the Opposed Test to determine whether the casting was successful as normal.
 
 (in short, failing your test does not help them unless you fumble. Succeeding your test does reduce their SL if you didn't win outright)
 
-⚫ *   If you Critical your Language (Magick) Test to Dispel, any Critical effect on the spell is nullified. Additionally, one Overcast of the incoming spell is nullified for every SL you achieve (+0 no effect on Overcast), Dispeller's choice.
+⚫ If you Critical your Language (Magick) Test to Dispel, any Critical effect on the spell is nullified. Additionally, one Overcast of the incoming spell is nullified for every SL you achieve (+0 no effect on Overcast), Dispeller's choice.
 
 
 🟢 **Partial Channeling**: Channeling does not require you to reach a spell's CN. Instead, your Channeling SL reduces the CN, and you can cast with the reduced CN whenever you wish.
