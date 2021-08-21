@@ -21,16 +21,16 @@ These macros are custom scripts to provide useful functionality.
 Characteristics have been accommodated as "items" for convenience.
 
 ```
-WFRP_Utility.rollItemMacro("ws", "characteristic");
-WFRP_Utility.rollItemMacro("bs", "characteristic");
-WFRP_Utility.rollItemMacro("s", "characteristic");
-WFRP_Utility.rollItemMacro("t", "characteristic");
-WFRP_Utility.rollItemMacro("i", "characteristic");
-WFRP_Utility.rollItemMacro("ag", "characteristic");
-WFRP_Utility.rollItemMacro("dex", "characteristic");
-WFRP_Utility.rollItemMacro("int", "characteristic");
-WFRP_Utility.rollItemMacro("wp", "characteristic");`
-WFRP_Utility.rollItemMacro("fel", "characteristic");
+game.wfrp4e.utility.rollItemMacro("ws", "characteristic");
+game.wfrp4e.utility.rollItemMacro("bs", "characteristic");
+game.wfrp4e.utility.rollItemMacro("s", "characteristic");
+game.wfrp4e.utility.rollItemMacro("t", "characteristic");
+game.wfrp4e.utility.rollItemMacro("i", "characteristic");
+game.wfrp4e.utility.rollItemMacro("ag", "characteristic");
+game.wfrp4e.utility.rollItemMacro("dex", "characteristic");
+game.wfrp4e.utility.rollItemMacro("int", "characteristic");
+game.wfrp4e.utility.rollItemMacro("wp", "characteristic");`
+game.wfrp4e.utility.rollItemMacro("fel", "characteristic");
 ```
 
 ***
@@ -38,7 +38,7 @@ WFRP_Utility.rollItemMacro("fel", "characteristic");
 ### Test a Skill
 Since skills are not draggable, you can still easily make a macro to do so.
 
-```WFRP_Utility.rollItemMacro("Athletics", "skill");```
+```game.wfrp4e.utility.rollItemMacro("Athletics", "skill");```
 
 ***
 
@@ -61,7 +61,7 @@ You can find table names by entering `/table help` in the chat.
 
 ## Bypassing the Roll Dialog
 
-`WFRP_Utility.rollItemMacro` takes an additional object as an optional argument that can bypass the roll dialog to instantly roll. `{bypass: true, testModifier: <value>, slBonus: <value>, successBonus: <value>}`
+`game.wfrp4e.utility.rollItemMacro` takes an additional object as an optional argument that can bypass the roll dialog to instantly roll. `{bypass: true, testModifier: <value>, slBonus: <value>, successBonus: <value>}`
 
 Example
-`WFRP_Utility.rollItemMacro("Zweihander", "weapon", {bypass : true, testModifier: -10, slBonus: 2, successBonus : 1});`
+`game.wfrp4e.utility.rollItemMacro("Zweihander", "weapon", {bypass : true, testModifier: -10, slBonus: 2, successBonus : 1});`
