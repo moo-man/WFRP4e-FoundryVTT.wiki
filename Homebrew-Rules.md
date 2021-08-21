@@ -84,6 +84,7 @@ _Ex. I have 4 Wounds left, 50 Toughness, I take 5 Damage. That would go 1 past 0
 ## Advantage
 
 🟢 * Advantage does not apply to Casting, but you do gain Advantage from successfully casting.
+
 🟢 * Advantage does</span> add to Channelling.
 
 **The Swirling Winds**:
@@ -125,7 +126,6 @@ _Ex. I am channeling a spell with a CN of8, and I have 5 SL in my Extended Test 
 
 🟢 **Critical Channelling**: If you successfullycast a spell from a Critical Channell, you add +SL equal to the spell's CN. These SL cannot be used to Overcast, only the SL generated in the test. If you fail the Casting Test, you miscast, or increase your miscast by 1.  
  
-
 _Ex: You Critically Channel Great Fires of U'Zhul (CN10). You then successfully cast with an SL of +5, your SL is considered to be 15for the purposes of Damage, however, you can only overcast twice._
 
 _Why? Well, say you Critical Channel something RAW. Ask yourself, wouldn't it have been better to just Cast? I think some reward is necessary for Critical Casting._
@@ -136,7 +136,7 @@ _Why? Well, say you Critical Channel something RAW. Ask yourself, wouldn't it ha
 
 ### Weapons
 
-🟢 Various weapon changes
+🟢 Various weapon changes (Details to come)
 
 🟢 **Penetrating**: to Penetrating X, where the weapon ignores X AP.
 
@@ -202,12 +202,12 @@ _Ex: Longbow atShort range receives a –20 Penalty_
 
 **Monstrous** = Weapon Damage + 3*SB
 
-⚫ *   Deathblow: Removed
+⚫ **Deathblow**: Removed
 
-⚫ *   Outnumbering: For every step larger than Medium, a creature counts as +1 creature for the sake of </span>being outnumbered.
+⚫ **Outnumbering**: For every step larger than Medium, a creature counts as +1 creature for the sake of </span>being outnumbered.
 _Ex. You need 4 Average creatures to outnumber a Large creature_
 
-⚫ *   Advantage: Larger creatures only lose 1 Advantage from taking damage, unless it is a critical. If Advantage is lost from suffering a Critical Hit, the roll on the table takes a –20 modifier for every Advantage lost.
+⚫ **Advantage**: Larger creatures only lose 1 Advantage from taking damage, unless it is a critical. If Advantage is lost from suffering a Critical Hit, the roll on the table takes a –20 modifier for every Advantage lost.
 
 
 # Work in Progress
