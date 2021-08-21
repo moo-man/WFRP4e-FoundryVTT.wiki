@@ -186,7 +186,7 @@ _Ex: Longbow atShort range receives a –20 Penalty_
 
 ### Size
 
-🔴 **Damage**: Damage is not changed by relative size. Instead, use absolute size,
+🟢  **Damage**: Damage is not changed by relative size. Instead, use absolute size:
 
 **Tiny** = Weapon Damage
 
