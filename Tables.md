@@ -1,34 +1,53 @@
-The wfrp4e system has many tables built into the system, which can be accessed in multiple ways. 
+The `wfrp4e` system has many tables built into the system, which can be accessed in multiple ways. 
+
+## Sidebar
+
+The tables in the system aren't FoundryVTT "Rollable Table" documents, but they can still be seen via the Rollable Table sidebar (although with much of the functionality such as sorting and folders)
+
+![image](https://user-images.githubusercontent.com/28637157/130329308-253c9077-bc89-4720-9001-eeef64abebe2.png)
+
 
 ## Chat Commands
 
 `/table help` will give you list of core tables available.
 
-![chrome_Xq9BjdagRK](https://user-images.githubusercontent.com/28637157/67040472-29275300-f0e9-11e9-998b-33b68defe7fe.png)
+![image](https://user-images.githubusercontent.com/28637157/130329597-2338b97c-e3b6-4eca-a36e-282ea05ef96b.png)
 
 You can then either click on the table you wish to roll on, or instead type the command. For example, `/table hitloc`.
 
+### Table Visibility - Why can't this table be seen?
+
+There's two elements to what tables are shown: Table Visibility and the `hide` property defined in the table.
+
+Each table has a "visibility" setting (accessed in the Table Sheet, see below). The default setting is blank, with options to "Show" or "Hide"
+
+**Chat Menu**: Regardless of GM or player, the tables shown in the Chat Menu are only those tables without the `hide` property. However, this is overriden by the Table Visibility setting.
+
+**Sidebar**: GMs see all tables in the sidebar, but by default, no tables are shown for players. GMs must specify "Show" visibility for them to see it there.
+
+##  The Table Sheet
+
+Anytime you can click on a table to roll it, you can also right click it to open up the table menu. This gives some extra options to work with.
+
+![image](https://user-images.githubusercontent.com/28637157/130329408-0ec5405d-220d-47c0-9633-f3dc9ee236dd.png)
+
 ### Table Modifiers
+Alternatively with chat commands, you can enter the modifier directly, `/table critarm +20`
 
-If you want to apply a modifier to a chat command, simply type `/table <table-name> <modifier>`, e.g. `/table critarm -20`.
+### Table Visibility
+This setting overrides the `hide` property of the table for the chat menu, and allows players to see tables in the sidebar. See **Table Visibility** above.
 
-You can also apply a modifier by right clicking on the table in the table list. See below under Table Modifier Menu
+### Minimum 1
+When checked, sets the minimum table result to be 1. Otherwise, if unchecked, when the table result is negative or 0, the result is disregarded. Note that this is not a "setting" and is not saved, it only applies to rolling via the table sheet.
+
+### Roll Mode
+Set the roll visibility. Note that this is not a "setting" and is not saved, it only applies to rolling via the table sheet. 
 
 ## Chat Card results
 
-Many tests could directly result in rolling on tables, Criticals, Fumbles, Miscasts, just to name a few. These can easily be done with clickable elements in the chat card. 
+Many test results will provide contextual tables based on the outcome, such as Criticals, Fumbles, Miscasts, just to name a few. These work like any other table link.
 
-![image](https://user-images.githubusercontent.com/28637157/67041719-db601a00-f0eb-11e9-86a1-2b5055081c34.png)
-
-This is also right clickable to apply a modifier, see below under "Table Modifier Menu"
-
-## Table Modifier Menu
-
-The Table Modifier Menu allows you to set a modifier before you roll, along with a "Minimum 1" option.
-
-![image](https://user-images.githubusercontent.com/28637157/67041551-802e2780-f0eb-11e9-8f2f-05d884f0d10a.png)
-
-The "Minimum 1" option, when checked, sets the minimum table result to be 1. Otherwise, if unchecked, when the table result is negative or 0, the result is disregarded. 
+![image](https://user-images.githubusercontent.com/28637157/130329784-b2ff5c16-7017-4dbc-840b-b82f06424c93.png)
 
 # Custom Tables
 
