@@ -1,3 +1,12 @@
+# What are Active Effects?
+
+# Effect Triggers
+
+# Effect Applications
+
+# Other Options
+
+# Examples
 ## Increase the Dodge skill
 `Type: Pre-Prepare Item`
 ```js
