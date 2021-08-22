@@ -2,7 +2,7 @@ The `wfrp4e` system has many tables built into the system, which can be accessed
 
 ## Sidebar
 
-The tables in the system aren't FoundryVTT "Rollable Table" documents, but they can still be seen via the Rollable Table sidebar (although with much of the functionality such as sorting and folders)
+The tables in the system aren't FoundryVTT "Rollable Table" documents, but they can still be seen via the Rollable Table sidebar (although without much of the functionality such as sorting and folders)
 
 ![image](https://user-images.githubusercontent.com/28637157/130329308-253c9077-bc89-4720-9001-eeef64abebe2.png)
 
