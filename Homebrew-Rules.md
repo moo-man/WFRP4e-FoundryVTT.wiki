@@ -140,7 +140,7 @@ _Why? Well, say you Critical Channel something RAW. Ask yourself, wouldn't it ha
 
 🟢 **Penetrating**: to Penetrating X, where the weapon ignores X AP.
 
-🟢 **Tiring**: Removed, changed it to a Quality called Momentum (Quality), where you only gain the listed Qualities if you have Advantage.
+🟢 **Added Momentum Quality**, Momentum can be given a value, such as Momentum (Penetrating, Impact), where you only gain the listed Qualities if you have Advantage.
 
 🟢 **Added Simple quality**: weapon can be used with Melee (Basic) or its native weapon group
 
