@@ -45,7 +45,7 @@ These innate talents would lead to a very troubled childhood. However, these may
 
 ⚫ **Unarmed**: You cannot use WS to oppose attacks from Weapons with Average or longer Reach if you have no weapon.
 
-⚫ **Falling**: Athletics test, Damage =3D (2 \* Yards) – SL. Rules for falling purposefully unchanged
+⚫ **Falling**: Athletics test, Damage = (2 * Yards) – SL. Rules for falling purposefully unchanged
 
 ⚫ **Criticals and Fumbles**: A Critical Wound's Effects do not occur if the creature who performed it did not win the opposed test. Only the Wounds from the Critical are applied as normal. Fumbles are unaffected, you can still fumble when winning.
 
