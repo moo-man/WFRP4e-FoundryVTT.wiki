@@ -69,7 +69,7 @@ _Ex. I have 4 Wounds left, 50 Toughness, I take 5 Damage. That would go 1 past 0
 
 🟢 **Calculating Damage**: Your individual SL isused to calculate damage done, not the opposed result SL.
 
-🟢 **Ranged Attack Modifiers**: For every +10 modifier on a ranged attack, 1 Damage is subtracted, for every –10 modifier, 1 Damage is added.
+🟢 **Ranged Attack Modifiers**: For every +10 modifier on a ranged attack, 1 Damage is subtracted, for every –10 modifier, 1 Damage is added. This rule also disables the "+0 if test modifier made you succeed" rule.
 
 ⚫ **Dodging Ranged Attacks**: You can dodge ranged attacks if you are aware of it and not Engaged. Otherwise, it is unopposed (but probably receives a penalty due to shooting into melee).
 
