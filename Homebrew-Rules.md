@@ -209,6 +209,35 @@ _Ex. You need 4 Average creatures to outnumber a Large creature_
 
 ⚫ **Advantage**: Larger creatures only lose 1 Advantage from taking damage, unless it is a critical. If Advantage is lost from suffering a Critical Hit, the roll on the table takes a –20 modifier for every Advantage lost.
 
+# Item Changes
+
+### Melee
+* Cavalry Hammer - Penetrating 3
+* Foil & Rapier - Damage reduced by 1
+* Knuckledusters - Added Undamaging
+* Main Gauche & Swordbreaker - Availabilities flipped (not implemented yet)
+* Halberd: Reach increased to Very Long, removed Defensive, add note: "Must choose either Hack or Impale"
+* Spear: Reach reduced to Long, reduce damage by 1, add Defensive, add Simple (homebrew quality)
+* Quarterstaff: Damage reduced by 2, add Simple (homebrew quality)
+* Pick: Add Penetrating 2, reduce damage by 1, availability changed to Scarce (not implemented yet)
+* Warhammer: Add Penetrating 2
+
+### Ranged
+* Hochland Long Rifle: Penetrating 2
+* Handgun: Penetrating 2
+* Pistol: Penetrating 1
+* Elf Bow: Penetrating 1
+* Longbow: Penetrating 1
+* Heavy Crossbow: Penetrating 2
+* Crossbow: Penetrating 1
+* Repeater Handgun: Penetrating 1
+* Sling: Change damage to SB + 2
+* Staff Sling: Change damage to SB + 3
+
+### Ammunition
+* Bullet and Powder: Penetrating +1
+* Elf Arrow: Penetrating +2
+
 
 # Work in Progress
 
