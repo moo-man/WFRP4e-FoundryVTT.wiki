@@ -136,7 +136,7 @@ _Why? Well, say you Critical Channel something RAW. Ask yourself, wouldn't it ha
 
 ### Weapons
 
-🟢 Various weapon changes (Details to come)
+🟢 Various weapon changes (see below)
 
 🟢 **Penetrating**: to Penetrating X, where the weapon ignores X AP.
 
