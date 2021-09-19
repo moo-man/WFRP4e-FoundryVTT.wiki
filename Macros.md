@@ -47,7 +47,7 @@ You can either use a chat macro
 `/table hitloc`
 
 Or a script macro
-`ChatMessage.create({content : WFRP_Tables.formatChatRoll("hitloc"), user : game.user.id})`
+`ChatMessage.create({content : game.wfrp4e.tables.formatChatRoll("hitloc"), user : game.user.id})`
 
 Script macros are more powerful - for example:
 *I want a macro to roll the Winds and Weather tables simultaneously*
