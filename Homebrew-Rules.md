@@ -130,7 +130,23 @@ _Ex: You Critically Channel Great Fires of U'Zhul (CN10). You then successfully 
 
 _Why? Well, say you Critical Channel something RAW. Ask yourself, wouldn't it have been better to just Cast? I think some reward is necessary for Critical Casting._
 
-🟢 **Casting after Channelling**: A failed casting counts as an interruption. You can keep the SLs channeled if this test is passed.
+🟢 **Casting after Channeling**: A failed casting counts as an interruption. You can keep the SLs channeled if this test is passed.
+
+### Magic inspired by Unofficial Grimoire (In-Progress)
+
+🔴 **Catastrophic Manifestation**:  As part of those rules, a third level of Miscasts is introduced. 
+
+🔴 **Altered Ingredients**: Ingredients react differently depending on how you channel your magic through them. Before casting or channeling, you have to decide whether you want to use the ingredient for Power or Control. Ingredients are consumed even if a spell fails. 
+
+🔴 **Power Component - Channeling**: when used in a Channeling Test, the Power Component doubles the number of PS gained on passing the test (see Power Transfer).
+
+⚫ **Power Component - Casting**: During a Cast Test, the Power Component allows you to flip the dice and alter the result of the test. However, if the value on the Unity die after reversing the Spellcasting Test exceeds your Willpower bonus, the energy bursts on you and releases a Minor Chaos Manifestation. (you need to manually edit the casting test result)
+
+🔴 **Control Component - Channeling and Casting**: When used in a Channeling or Spell Casting Test, the control component acts as a fuse for out of control magic. Reduce the weight of one of the manifestations by one level: i.e., Catastrophic to Major, Major to Minor, or Minor to none. 
+
+🔴 **Power Transfer**: during Channeling, it is assumed that you are unloading excess PS beyond what is required harmlessly reducing the spell's health to 0. After performing the test, you may instead save the excess magical energy you have accumulated and apply it to the Transfer of Power when Casting a Spell. (Example: Bianca casts a spell with CN 3 and gains 7 SL; after casting a spell, she decides to collect an additional 4 SL for the effects of a Critical Cast.) But this extra power comes at a cost. If the Spell Casting Test fails, you will lose all energy and trigger a Minor Manifestation. Furthermore, any double or any roll ending in 0 for a Language (Magic) skill is treated as Bad Luck (i.e. 00, 99, 90, 88 etc), and any Bad Luck is treated as a Major Manifestation instead of a Minor. 
+
+🔴 **Quick Casting**: If you sacrifice Movement and all free actions, you can use your turn to quickly Channel and Cast a Spell in the same action. Because you are in a hurry, increase the weight of each Manifestation you evoke by one level (ie, From Minor to Major or Major to Catastrophic).
 
 # Chapter 11: The Consumers' Guide
 
