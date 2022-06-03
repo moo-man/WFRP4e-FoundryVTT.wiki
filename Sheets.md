@@ -163,6 +163,8 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
 **11. Weapon Lists** - The equipped weapons are shown here to roll from, which works the same way as in the |Combat Tab|
 
 **12. Hit Locations** - Hit locations are shown here, along with the associated AP on each location. The Orange represents Armour, Blue represents Shield, and Green is the TB of the Actor.
+  * **RC** - Right click on the Armour or Shield AP values to reduce by 1, representing damage to the item (from things such as Hack or Critical Deflection)
+  * **LC** - Left click to repair/undo damage to that location
 
 # Vehicle Sheet
 TODO
