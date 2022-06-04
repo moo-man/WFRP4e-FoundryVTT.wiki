@@ -124,7 +124,7 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
 
 - You can use careers to quickly generate creature statistics. Simply drag and drop a career onto the sheet and it will add the characteristics, skills, and talents of that career. 
 
-![creature-main](https://user-images.githubusercontent.com/28637157/171747219-a4a9a266-26e6-4c98-a7e1-1baf59b95120.jpg)
+![creature-main](https://user-images.githubusercontent.com/28637157/171969185-d9ee122b-ecd8-478e-bd99-042067339d0e.jpg)
 
 **1. Name** - Name of the Creature. Note that this name is not generally displayed in chat or the canvas. The Token name is what should be used as the "public name". (For more on configuring Tokens, see [the FoundryVTT Knowledge Base](https://foundryvtt.com/article/tokens/ )
 
