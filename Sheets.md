@@ -16,6 +16,8 @@ The Character sheet is intended for player characters and has all the specific f
 **3. Gender** - Gender of the character
 
 **4. Character Details** - Details such as class/career/status and height/weight/age. Some of these are derived - Class, Career Group, Career, and Status are derived from your **Current** career. See the Career List (**13**) for more information.
+  * **LC** - Left click on the character's status to apply a bonus, increasing the standing or tier
+  * **RC** - Right click on the character's status to apply a penalty, decreasing the standing or tier
 
 **5. Tabs** - Tabs of the character sheet.
 
@@ -51,6 +53,7 @@ The Character sheet is intended for player characters and has all the specific f
 
 **9. Wounds** - Shows the Current / Maximum Wound value for the character. The Current field is editable. The Maximum field is (usually) equal to SB + 2 * TB + WPB. You can also enter a relative value in the Current field to calculate the total (e.g. enter -3 to subtract 3 wounds, or +5 to add 5)
    * **RC** - Right click the Maximum wounds to switch it to disable auto calculation and enter maximum wounds manually. 
+   * **LC** - Left Click on the Bed icon to Rest, which automatically rolls and generates Wounds healed. Drag and drop onto the character sheet to apply.
 
 **10. Critical Wounds** - Shows the Current / Maximum Critical Wounds for the character. The Current field is *readonly*. It is derived from the number of Critical Items the Actor has. The Maximum field is equal to the Actor's Toughness.
     * **RC** - Right click the Maximum Critical Wounds to switch it to disable auto calculation and enter maximum manually. 
@@ -165,6 +168,11 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
 **12. Hit Locations** - Hit locations are shown here, along with the associated AP on each location. The Orange represents Armour, Blue represents Shield, and Green is the TB of the Actor.
   * **RC** - Right click on the Armour or Shield AP values to reduce by 1, representing damage to the item (from things such as Hack or Critical Deflection)
   * **LC** - Left click to repair/undo damage to that location
+
+**13. Quick Roll Buttons** - Commonly used rolls are always available in the header of the Creature Overview
+  * Paw - Perform a **Stomp** attack
+  * Arrow - Roll the Dodge Skill
+  * Question Mark - Roll an Improvised Weapon Attack
 
 # Vehicle Sheet
 TODO
