@@ -1,3 +1,8 @@
+```
+LC - Left Click Action
+RC - Right Click Action
+```
+
 This page goes over specific tabs of the [Actor Sheets](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheets)
 
 # Skills Tab
