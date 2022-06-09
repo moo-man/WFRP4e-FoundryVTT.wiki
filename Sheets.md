@@ -22,7 +22,7 @@ The Character sheet is intended for player characters and has all the specific f
 **5. Tabs** - Tabs of the character sheet.
 
    * |Main Tab| - You are here!
-   * |Skills Tab|
+   * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
    * |Talents Tab|
    * |Combat Tab|
    * |Effects Tab|
@@ -106,7 +106,7 @@ The NPC sheet is intended for detailed NPCs in the game that would operate simil
 
 **8. Tabs** - Tabs of the character sheet.
 
-   * |Main Tab| - You are here! (The NPC main tab is identical to the |Skills Tab|)
+   * |Main Tab| - You are here! (The NPC main tab is identical to the [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab))
    * |Talents Tab|
    * |Careers Tab|
    * |Combat Tab|
@@ -149,7 +149,7 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
 **8. Tabs** - Tabs of the character sheet.
 
    * |Main Tab| - You are here! See **Creature Overview** below
-   * |Skills Tab|
+   * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
    * |Combat Tab|
    * |Effects Tab|
    * |Trappings Tab|
