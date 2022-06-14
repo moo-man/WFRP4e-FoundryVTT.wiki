@@ -23,7 +23,7 @@ The Character sheet is intended for player characters and has all the specific f
 
    * |Main Tab| - You are here!
    * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
-   * |Talents Tab|
+   * [Talents Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#talents-tab)
    * |Combat Tab|
    * |Effects Tab|
    * |Trappings Tab|
@@ -107,7 +107,7 @@ The NPC sheet is intended for detailed NPCs in the game that would operate simil
 **8. Tabs** - Tabs of the character sheet.
 
    * |Main Tab| - You are here! (The NPC main tab is identical to the [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab))
-   * |Talents Tab|
+   * [Talents Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#talents-tab)
    * |Careers Tab|
    * |Combat Tab|
    * |Effects Tab|
