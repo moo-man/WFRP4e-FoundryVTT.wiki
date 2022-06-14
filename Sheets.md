@@ -31,7 +31,7 @@ The Character sheet is intended for player characters and has all the specific f
 
 **6. Characteristics** - This grid represents the character's characteristics
 
-   * The Header shows the abbreviation for each characteristic, as well as possibly a + or ✓. These are **Advancement Indicators** and mark the characteristic as available to advance (either derived from the career or marked specifically in the Item Sheet LINK).
+   * The Header shows the abbreviation for each characteristic, as well as possibly a `+` or `✓`. These are **Advancement Indicators** and mark the characteristic as available to advance (determined by the Actor's Career).
      * **LC**- Left click on an Advancement Indicator to Advance the characteristic and spend the appropriate amount of Experience
      * **RC**- Right click on an Advancement Indicator to un-Advance the characteristic, refunding the appropriate amount of Experience
 
