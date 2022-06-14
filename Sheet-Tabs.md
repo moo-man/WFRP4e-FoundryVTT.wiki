@@ -21,7 +21,7 @@ There's two "modes" for the skills tab, Skills and Extended Tests. Extended Test
 
 ***
 
-![skills](https://user-images.githubusercontent.com/28637157/173693954-88316d09-bf33-45a4-a0b6-f512021185d1.jpg)
+![skills](https://user-images.githubusercontent.com/28637157/173696062-9f4a31c8-27fc-4a5e-b9e2-b97c1aca9f40.jpg)
 
 **1. Skill Header** - Header for each skill section, listing the column names.
   * **LC** - Left click on the `+` symbol to create a new, blank skill in that section
@@ -55,3 +55,25 @@ There's two "modes" for the skills tab, Skills and Extended Tests. Extended Test
     * Chevron - Open the Dropdown for the Extended Test
     * Trash Can - Delete the Extended Test
 
+# Talents Tab 
+
+The Talents tab displays the list of Talents that the Actor currently owns, while showing the number of times taken and the `Tests` value.
+
+![talents](https://user-images.githubusercontent.com/28637157/173695910-c64b47f8-9473-46d0-a1f6-9315aedccfc7.jpg)
+
+**1. Talent Header** - Header describing the talents.
+  * **LC** - Left click on the A-Z sorting button to reorder the talents alphabetically.
+  * **LC** - Left click on the `+` symbol to create a new, blank skill in that section
+
+**2. Talent Row** - Lists the details of the Talent: Times taken, and the `Tests` property, if it exists.
+  * **LC** - Left click on the name of the Talent to show the full description in a dropdown menu
+  * **LC/RC** - If the Times Taken value is **bold**, that means it can be advanced (either provided from the career or forced from the |Talent Sheet|). left click to Advance the Talent and deduct appropriate experience, or right click to reverse the process. 
+  * **Item Controls**
+    * Speech Bubble - |Post| the Talent to Chat
+    * Notepad - Open the |Talent Sheet|
+    * Chevron - Open the Dropdown for the Talent
+    * Trash Can - Delete the Talent
+
+**3. Untrained Talents** - These are Talents that are available to purchase from your Career, but that the character doesn't currently have.
+  * **LC** - Left click to purchase the Talent, deducting Experience as appropriate
+  * **RC** - Right click to open the Talent's sheet
