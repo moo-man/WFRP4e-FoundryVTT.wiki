@@ -21,7 +21,7 @@ There's two "modes" for the skills tab, Skills and Extended Tests. Extended Test
 
 ***
 
-![skills](https://user-images.githubusercontent.com/28637157/172950409-67fd77c6-c060-4b77-8e95-f03a3b0ce848.jpg)
+![skills](https://user-images.githubusercontent.com/28637157/173693954-88316d09-bf33-45a4-a0b6-f512021185d1.jpg)
 
 **1. Skill Header** - Header for each skill section, listing the column names.
   * **LC** - Left click on the `+` symbol to create a new, blank skill in that section
@@ -31,14 +31,22 @@ There's two "modes" for the skills tab, Skills and Extended Tests. Extended Test
   * **LC** - Left click on the trash can icon to delete the skill
   * **RC** - Right click on a skill name to open up the |Skill Item Sheet|
 
+  * **Advancement Indicators** - Next to some skill names you may see a `+` or a `✓`. These are **Advancement Indicators** and mark the skill as available to advance (either derived from the career or marked specifically in the |Item Sheet|). Note that the `✓` means that the skill is sufficiently advanced to be considered complete in the Actor's current Career.
+     * **LC**- Left click on an Advancement Indicator to Advance the skill and spend the appropriate amount of Experience
+     * **RC**- Right click on an Advancement Indicator to un-Advance the skill, refunding the appropriate amount of Experience
+ 
 **3. Extended Tests** - Shows the number of Extended Tests active
   * **LC** - Left Click on the label or arrow to view the Extended Tests list
 
-**4. Extended Tests Header** - Header for the Extended Test list
+**4. Untrained Skills** - These are skills that are available to advance from your Career, but that the character doesn't currently have.
+  * **LC** - Left click to add the skill to the actor, making it available to use and advance
+  * **RC** - Right click to open the skill's sheet 
+
+**5. Extended Tests Header** - Header for the Extended Test list
   * **LC** - Left click the arrow to go back to the normal skill view
   * **LC** - Left click the `+` icon to add a blank Extended Test item
 
-**5. Extended Test Row** - Lists details of a particular Extended Test, including name and current progress. See the |Extended Test Item Sheet| for more on how to configure Extended Tests.
+**6. Extended Test Row** - Lists details of a particular Extended Test, including name and current progress. See the |Extended Test Item Sheet| for more on how to configure Extended Tests.
   * **LC** - Left click on the name of the Extended Test to |Roll an Extended Test|
   * **LC/RC** - Left/Right Click on the SL Counter of an Extended Test to Increment/Decrement (respectively) the SL.
   * **Item Controls**
