@@ -24,7 +24,7 @@ The Character sheet is intended for player characters and has all the specific f
    * |Main Tab| - You are here!
    * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
    * [Talents Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#talents-tab)
-   * |Combat Tab|
+   * [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
    * |Effects Tab|
    * |Trappings Tab|
    * |Notes Tab|
@@ -109,7 +109,7 @@ The NPC sheet is intended for detailed NPCs in the game that would operate simil
    * |Main Tab| - You are here! (The NPC main tab is identical to the [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab))
    * [Talents Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#talents-tab)
    * |Careers Tab|
-   * |Combat Tab|
+   * [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
    * |Effects Tab|
    * |Trappings Tab|
    * |Notes Tab|
@@ -150,7 +150,7 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
 
    * |Main Tab| - You are here! See **Creature Overview** below
    * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
-   * |Combat Tab|
+   * [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
    * |Effects Tab|
    * |Trappings Tab|
    * |Notes Tab|
@@ -163,7 +163,7 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
   * **Double RC** - Double right click will open the item's sheet for editing. 
   * **Del** - Hover over an item and press the delete key to delete the item from the Actor.
 
-**11. Weapon Lists** - The equipped weapons are shown here to roll from, which works the same way as in the |Combat Tab|
+**11. Weapon Lists** - The equipped weapons are shown here to roll from, which works the same way as in the [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
 
 **12. Hit Locations** - Hit locations are shown here, along with the associated AP on each location. The Orange represents Armour, Blue represents Shield, and Green is the TB of the Actor.
   * **RC** - Right click on the Armour or Shield AP values to reduce by 1, representing damage to the item (from things such as Hack or Critical Deflection)
