@@ -25,7 +25,7 @@ The Character sheet is intended for player characters and has all the specific f
    * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
    * [Talents Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#talents-tab)
    * [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
-   * |Effects Tab|
+   * [Effects Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#effects-tab)
    * |Trappings Tab|
    * |Notes Tab|
 
@@ -110,7 +110,7 @@ The NPC sheet is intended for detailed NPCs in the game that would operate simil
    * [Talents Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#talents-tab)
    * |Careers Tab|
    * [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
-   * |Effects Tab|
+   * [Effects Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#effects-tab)
    * |Trappings Tab|
    * |Notes Tab|
 
@@ -151,7 +151,7 @@ The Creature sheet is intended for generic enemies or NPCs in the world, typical
    * |Main Tab| - You are here! See **Creature Overview** below
    * [Skills Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#skills-tab)
    * [Combat Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#combat-tab)
-   * |Effects Tab|
+   * [Effects Tab](https://github.com/moo-man/WFRP4e-FoundryVTT/wiki/Sheet-Tabs#effects-tab)
    * |Trappings Tab|
    * |Notes Tab|
 
