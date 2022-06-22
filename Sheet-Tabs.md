@@ -101,11 +101,11 @@ The Combat Tab displays everything relevant to combat in a concise way and usefu
   * **LC** - Displays details of the Weapon Group, if any specials rules exist for it
 
 **6. Weapon Damage** - This shows the Damage rating of the weapon
-  **RC** - Right Click to cause Damage to the weapon, reducing its Damage by 1
-  **LC** - Left Click to to repair the weapon, increasing its Damage by 1 if the weapon took damage. 
+  * **RC** - Right Click to cause Damage to the weapon, reducing its Damage by 1
+  * **LC** - Left Click to to repair the weapon, increasing its Damage by 1 if the weapon took damage. 
 
 **7. Weapon Reach** - Shows the Reach of the weapon
-  **LC** - Shows a description of the Weapon's reach, typically giving more details on how long the weapon is. 
+  * **LC** - Shows a description of the Weapon's reach, typically giving more details on how long the weapon is. 
 
 **8. Miscellaneous Weapon Properties** - Here general properties are displayed, such as whether the weapon is in the offhand, whether it's a two-handed weapon, or whether the weapon is loaded. 
   * **LC** - Left click on the Loaded property to manually load or unload the Weapon. See |Weapon Rolls| for more information on weapon loading. Additionally, if the weapon has the *Repeater* Quality, this will instead be a numeric value. e.g. `4/4 Loaded`. Left clicking in this case will add 1 to the loaded value
