@@ -80,7 +80,7 @@ The Talents tab displays the list of Talents that the Actor currently owns, whil
 
 # Combat Tab 
 
-The Combat Tab displays everything relevant to combat in a concise way and useful way
+The Combat Tab displays everything relevant to combat in a concise and useful way
 
 ![combat](https://user-images.githubusercontent.com/28637157/173975528-aad04617-55e1-4127-a4cc-133ade67f53d.jpg)
 
